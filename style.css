@@ -1,0 +1,172 @@
+/* Importando fonte moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --bg-body: #000000;
+    /* Fundo Totalmente Preto */
+    --bg-container: #1a1a1a;
+    /* Fundo do painel levemente cinza para contraste */
+    --color-babbage: #ffffff;
+    /* Branco */
+    --color-ada: #ff3131;
+    /* Vermelho vibrante */
+    --color-turing: #00a2ff;
+    /* Azul vibrante */
+    --text-body: #cccccc;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-body);
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    background: var(--bg-container);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+    border: 1px solid #333;
+}
+
+/* Título Principal do Site */
+h1 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.intro {
+    text-align: center;
+    color: #888;
+    margin-bottom: 40px;
+}
+
+/* Estilo das Abas (Botoes) */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.tab-link {
+    background: #222;
+    border: 1px solid #444;
+    padding: 12px 25px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 8px;
+    color: #888;
+    transition: all 0.3s ease;
+}
+
+/* Cores dos botões ao passar o mouse e ativo */
+.tab-link:hover {
+    color: #fff;
+    border-color: #777;
+}
+
+/* Botão Babbage - Branco */
+.tab-link:nth-child(1).active {
+    background: var(--color-babbage);
+    color: #000;
+    border-color: var(--color-babbage);
+}
+
+/* Botão Ada - Vermelho */
+.tab-link:nth-child(2).active {
+    background: var(--color-ada);
+    color: #fff;
+    border-color: var(--color-ada);
+}
+
+/* Botão Turing - Azul */
+.tab-link:nth-child(3).active {
+    background: var(--color-turing);
+    color: #fff;
+    border-color: var(--color-turing);
+}
+
+/* Conteúdo das Abas */
+.tab-content {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Títulos Específicos de cada Ator */
+#babbage h2 {
+    color: var(--color-babbage);
+    font-size: 2rem;
+    border-bottom: 2px solid var(--color-babbage);
+    padding-bottom: 10px;
+}
+
+#ada h2 {
+    color: var(--color-ada);
+    font-size: 2rem;
+    border-bottom: 2px solid var(--color-ada);
+    padding-bottom: 10px;
+}
+
+#turing h2 {
+    color: var(--color-turing);
+    font-size: 2rem;
+    border-bottom: 2px solid var(--color-turing);
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #eee;
+    margin-top: 30px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #252525;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    color: #ddd;
+}
+
+/* Animação */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .tabs {
+        flex-direction: column;
+    }
+}
